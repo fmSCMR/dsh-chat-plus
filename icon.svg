@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="DSH Chat Plus">
+  <defs>
+    <linearGradient id="g" x1="16" y1="12" x2="112" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4d7cff"/>
+      <stop offset="1" stop-color="#2152d9"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#g)"/>
+  <path d="M32 38c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v27c0 6.6-5.4 12-12 12H61L43 91V77h1c-6.6 0-12-5.4-12-12V38Z" fill="#fff" opacity=".96"/>
+  <circle cx="47" cy="52" r="4" fill="#3260e9"/>
+  <circle cx="64" cy="52" r="4" fill="#3260e9"/>
+  <circle cx="81" cy="52" r="4" fill="#3260e9"/>
+  <circle cx="98" cy="99" r="22" fill="#fff"/>
+  <path d="M98 87v24M86 99h24" stroke="#2d5de8" stroke-width="6" stroke-linecap="round"/>
+</svg>

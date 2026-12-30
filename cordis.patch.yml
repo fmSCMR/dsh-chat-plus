@@ -1,0 +1,6 @@
+# DSH Chat Plus is a single host row.  Its browser half is declared in
+# package.json -> dsh.client and served by the official client module loader.
+- insert:
+    - id: dsh-chat-plus
+      name: dsh-chat-plus
+      config: {}

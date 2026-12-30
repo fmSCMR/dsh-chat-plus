@@ -1,0 +1,25 @@
+dist/
+node_modules/
+backups/
+*.tmp
+*.log
+.env*
+.dsh/
+chat-plus/
+test-lab/
+qa/
+
+# Local development and recovery data
+*.jsonl
+*.jsonl.zst
+*.sqlite*
+*.pem
+*.key
+*.zip
+exports/
+sessions/
+vault/
+artifacts/
+research/
+.vscode/
+.idea/
